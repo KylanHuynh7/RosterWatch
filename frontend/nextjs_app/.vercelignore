@@ -1,0 +1,7 @@
+
+.env*
+.vercel/
+.next/
+node_modules/
+*.backup
+.DS_Store
